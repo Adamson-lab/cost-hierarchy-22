@@ -1,0 +1,48 @@
+{
+  "id": "meridian", "name": "Meridian National Bank", "kind": "org",
+  "children": [
+    {"id": "bu-retail", "name": "Retail Banking", "kind": "bu", "owner": "cfo.retail@meridian.example", "cost_center": "CC-1000",
+     "children": [
+       {"id": "prod-cards", "name": "Cards Platform", "kind": "product", "owner": "vp.cards@meridian.example", "cost_center": "CC-1010",
+        "children": [
+          {"id": "cards-aws-prod", "name": "cards-aws-prod", "kind": "account", "attrs": {"cloud": "aws", "account_id": "111111111111", "env": "prod", "budget_monthly": 52000}},
+          {"id": "cards-aws-dev", "name": "cards-aws-dev", "kind": "account", "attrs": {"cloud": "aws", "account_id": "111111111112", "env": "nonprod", "budget_monthly": 9000}},
+          {"id": "cards-az-prod", "name": "cards-az-prod", "kind": "account", "attrs": {"cloud": "azure", "account_id": "sub-cards-0001", "env": "prod", "budget_monthly": 21000}}
+        ]},
+       {"id": "prod-digital", "name": "Digital Banking", "kind": "product", "owner": "vp.digital@meridian.example", "cost_center": "CC-1020",
+        "children": [
+          {"id": "digital-gcp-prod", "name": "digital-gcp-prod", "kind": "account", "attrs": {"cloud": "gcp", "account_id": "digital-prod-482913", "env": "prod", "budget_monthly": 64000}},
+          {"id": "digital-gcp-dev", "name": "digital-gcp-dev", "kind": "account", "attrs": {"cloud": "gcp", "account_id": "digital-dev-482914", "env": "nonprod", "budget_monthly": 12000}},
+          {"id": "digital-aws-prod", "name": "digital-aws-prod", "kind": "account", "attrs": {"cloud": "aws", "account_id": "111111111113", "env": "prod", "budget_monthly": 18000}}
+        ]}
+     ]},
+    {"id": "bu-treasury", "name": "Treasury", "kind": "bu", "owner": "cfo.treasury@meridian.example", "cost_center": "CC-2000",
+     "children": [
+       {"id": "prod-liquidity", "name": "Liquidity Engine", "kind": "product", "owner": "vp.liquidity@meridian.example", "cost_center": "CC-2010",
+        "children": [
+          {"id": "liq-aws-prod", "name": "liq-aws-prod", "kind": "account", "attrs": {"cloud": "aws", "account_id": "222222222221", "env": "prod", "budget_monthly": 31000}},
+          {"id": "liq-az-prod", "name": "liq-az-prod", "kind": "account", "attrs": {"cloud": "azure", "account_id": "sub-liq-0001", "env": "prod", "budget_monthly": 15000}}
+        ]},
+       {"id": "prod-reporting", "name": "Regulatory Reporting", "kind": "product", "owner": "vp.reporting@meridian.example", "cost_center": "CC-2020",
+        "children": [
+          {"id": "rep-az-nonprod", "name": "rep-az-nonprod", "kind": "account", "attrs": {"cloud": "azure", "account_id": "sub-rep-0002", "env": "nonprod", "budget_monthly": 6000}}
+        ]}
+     ]},
+    {"id": "bu-markets", "name": "Capital Markets", "kind": "bu", "owner": "cfo.markets@meridian.example", "cost_center": "CC-3000",
+     "children": [
+       {"id": "prod-risk", "name": "Risk Analytics", "kind": "product", "owner": "vp.risk@meridian.example", "cost_center": "CC-3010",
+        "children": [
+          {"id": "risk-gcp-prod", "name": "risk-gcp-prod", "kind": "account", "attrs": {"cloud": "gcp", "account_id": "risk-prod-771200", "env": "prod", "budget_monthly": 88000}},
+          {"id": "risk-aws-sbx", "name": "risk-aws-sbx", "kind": "account", "attrs": {"cloud": "aws", "account_id": "333333333331", "env": "sandbox", "budget_monthly": 3000}}
+        ]}
+     ]},
+    {"id": "bu-platform", "name": "Platform & Shared Services", "kind": "bu", "owner": "cto@meridian.example", "cost_center": "CC-9000",
+     "children": [
+       {"id": "net-hub-aws", "name": "net-hub-aws", "kind": "account", "attrs": {"cloud": "aws", "account_id": "999000000001", "env": "shared", "pool": "network"}},
+       {"id": "net-hub-az", "name": "net-hub-az", "kind": "account", "attrs": {"cloud": "azure", "account_id": "sub-hub-0001", "env": "shared", "pool": "network"}},
+       {"id": "sec-tooling-aws", "name": "sec-tooling-aws", "kind": "account", "attrs": {"cloud": "aws", "account_id": "999000000002", "env": "shared", "pool": "security"}},
+       {"id": "obs-gcp", "name": "obs-gcp", "kind": "account", "attrs": {"cloud": "gcp", "account_id": "obs-shared-110022", "env": "shared", "pool": "observability"}},
+       {"id": "aws-payer", "name": "aws-payer", "kind": "account", "attrs": {"cloud": "aws", "account_id": "999000000000", "env": "shared", "pool": "support"}}
+     ]}
+  ]
+}

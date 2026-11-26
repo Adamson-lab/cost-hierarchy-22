@@ -1,0 +1,10 @@
+{
+  "targets": ["bu-retail", "bu-treasury", "bu-markets"],
+  "pools": [
+    {"pool": "network",       "method": "proportional"},
+    {"pool": "security",      "method": "even"},
+    {"pool": "observability", "method": "driver", "driver": {"bu-retail": 50, "bu-treasury": 20, "bu-markets": 30}},
+    {"pool": "support",       "method": "proportional"},
+    {"pool": "unallocated",   "method": "proportional"}
+  ]
+}

@@ -1,0 +1,78 @@
+flowchart TB
+  meridian["Meridian National Bank<br/>$388,822"]
+  bu_retail["Retail Banking<br/>$164,202"]
+  meridian --> bu_retail
+  prod_cards["Cards Platform<br/>$74,747"]
+  bu_retail --> prod_cards
+  cards_aws_prod["cards-aws-prod<br/>AWS · prod<br/>$48,985"]
+  prod_cards --> cards_aws_prod
+  cards_aws_dev["cards-aws-dev<br/>AWS · nonprod<br/>$8,322"]
+  prod_cards --> cards_aws_dev
+  cards_az_prod["cards-az-prod<br/>AZ · prod<br/>$17,440"]
+  prod_cards --> cards_az_prod
+  prod_digital["Digital Banking<br/>$89,455"]
+  bu_retail --> prod_digital
+  digital_gcp_prod["digital-gcp-prod<br/>GCP · prod<br/>$60,965"]
+  prod_digital --> digital_gcp_prod
+  digital_gcp_dev["digital-gcp-dev<br/>GCP · nonprod<br/>$11,756"]
+  prod_digital --> digital_gcp_dev
+  digital_aws_prod["digital-aws-prod<br/>AWS · prod<br/>$16,734"]
+  prod_digital --> digital_aws_prod
+  bu_treasury["Treasury<br/>$45,060"]
+  meridian --> bu_treasury
+  prod_liquidity["Liquidity Engine<br/>$39,122"]
+  bu_treasury --> prod_liquidity
+  liq_aws_prod["liq-aws-prod<br/>AWS · prod<br/>$26,033"]
+  prod_liquidity --> liq_aws_prod
+  liq_az_prod["liq-az-prod<br/>AZ · prod<br/>$13,090"]
+  prod_liquidity --> liq_az_prod
+  prod_reporting["Regulatory Reporting<br/>$5,938"]
+  bu_treasury --> prod_reporting
+  rep_az_nonprod["rep-az-nonprod<br/>AZ · nonprod<br/>$5,938"]
+  prod_reporting --> rep_az_nonprod
+  bu_markets["Capital Markets<br/>$88,533"]
+  meridian --> bu_markets
+  prod_risk["Risk Analytics<br/>$88,533"]
+  bu_markets --> prod_risk
+  risk_gcp_prod["risk-gcp-prod<br/>GCP · prod<br/>$85,640"]
+  prod_risk --> risk_gcp_prod
+  risk_aws_sbx["risk-aws-sbx<br/>AWS · sandbox<br/>$2,893"]
+  prod_risk --> risk_aws_sbx
+  bu_platform["Platform & Shared Services<br/>$91,027"]
+  meridian --> bu_platform
+  net_hub_aws["net-hub-aws<br/>AWS · shared<br/>$19,076"]
+  bu_platform --> net_hub_aws
+  net_hub_az["net-hub-az<br/>AZ · shared<br/>$18,952"]
+  bu_platform --> net_hub_az
+  sec_tooling_aws["sec-tooling-aws<br/>AWS · shared<br/>$22,057"]
+  bu_platform --> sec_tooling_aws
+  obs_gcp["obs-gcp<br/>GCP · shared<br/>$13,951"]
+  bu_platform --> obs_gcp
+  aws_payer["aws-payer<br/>AWS · shared<br/>$16,991"]
+  bu_platform --> aws_payer
+  style meridian fill:#1f2937,color:#fff
+  style bu_retail fill:#0f766e,color:#fff
+  style bu_treasury fill:#0f766e,color:#fff
+  style bu_markets fill:#0f766e,color:#fff
+  style bu_platform fill:#0f766e,color:#fff
+  style prod_cards fill:#1d4ed8,color:#fff
+  style prod_digital fill:#1d4ed8,color:#fff
+  style prod_liquidity fill:#1d4ed8,color:#fff
+  style prod_reporting fill:#1d4ed8,color:#fff
+  style prod_risk fill:#1d4ed8,color:#fff
+  style cards_aws_prod fill:#f3f4f6,color:#111,stroke:#9ca3af
+  style cards_aws_dev fill:#f3f4f6,color:#111,stroke:#9ca3af
+  style cards_az_prod fill:#f3f4f6,color:#111,stroke:#9ca3af
+  style digital_gcp_prod fill:#f3f4f6,color:#111,stroke:#9ca3af
+  style digital_gcp_dev fill:#f3f4f6,color:#111,stroke:#9ca3af
+  style digital_aws_prod fill:#f3f4f6,color:#111,stroke:#9ca3af
+  style liq_aws_prod fill:#f3f4f6,color:#111,stroke:#9ca3af
+  style liq_az_prod fill:#f3f4f6,color:#111,stroke:#9ca3af
+  style rep_az_nonprod fill:#f3f4f6,color:#111,stroke:#9ca3af
+  style risk_gcp_prod fill:#f3f4f6,color:#111,stroke:#9ca3af
+  style risk_aws_sbx fill:#f3f4f6,color:#111,stroke:#9ca3af
+  style net_hub_aws fill:#f3f4f6,color:#111,stroke:#9ca3af
+  style net_hub_az fill:#f3f4f6,color:#111,stroke:#9ca3af
+  style sec_tooling_aws fill:#f3f4f6,color:#111,stroke:#9ca3af
+  style obs_gcp fill:#f3f4f6,color:#111,stroke:#9ca3af
+  style aws_payer fill:#f3f4f6,color:#111,stroke:#9ca3af
